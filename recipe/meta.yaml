@@ -1,5 +1,5 @@
 {% set name = "jupyterlite-terminal" %}
-{% set version = "1.8.0" %}
+{% set version = "1.9.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/jupyterlite_terminal-{{ version }}.tar.gz
-  sha256: efa07b0f77330546d6e6f28b66f7d2fb7a13c64e5df533476a614453a28d127f
+  sha256: 9f519a92c52dc86903ff9e273937d122fafbdfbbc2ccc592d27cec0ac466e067
 
 build:
   noarch: python
